@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repuestos Lezcano - Tu Tienda de Confianza</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #60a5fa 100%);
+        }
+        .product-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        .category-btn {
+            transition: all 0.3s ease;
+        }
+        .category-btn:hover {
+            background-color: #3b82f6;
+            color: white;
+        }
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #3b82f6 0%, #60a5fa 100%);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center mr-3">
+                        <i class="fas fa-cogs text-white text-xl"></i>
+                    </div>
+                    <h1 class="text-2xl font-bold text-gray-800">REPUESTOS LEZCANO</h1>
+                </div>
+                
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="text-gray-700 hover:text-blue-600 font-medium">Inicio</a>
+                    <a href="#productos" class="text-gray-700 hover:text-blue-600 font-medium">Productos</a>
+                    <a href="#nosotros" class="text-gray-700 hover:text-blue-600 font-medium">Nosotros</a>
+                    <a href="#contacto" class="text-gray-700 hover:text-blue-600 font-medium">Contacto</a>
+                </nav>
+
+                <div class="flex items-center space-x-4">
+                    <button class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">
+                        <i class="fas fa-phone mr-2"></i>Llamar
+                    </button>
+                    <button class="md:hidden text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-gradient text-white py-20">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6">Repuestos de Calidad para tu Auto</h2>
+                    <p class="text-xl mb-8 opacity-90">Más de 20 años brindando los mejores repuestos automotrices con garantía y servicio técnico especializado.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <button class="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
+                            Ver Catálogo
+                        </button>
+                        <button class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition">
+                            Contactar
+                        </button>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 transform rotate-2">
+                        <img 
+                            src="https://placehold.co/800x500" 
+                            alt="Amplio surtido de repuestos automotrices organizados en estanterías metálicas con iluminación profesional"
+                            class="w-full h-auto rounded-xl shadow-2xl transform -rotate-2"
+                            onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'bg-gray-200 h-80 rounded-xl flex items-center justify-center\'><i class=\'fas fa-cogs text-4xl text-gray-400\'></i></div>'"
+                        >
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="productos" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Productos Destacados</h2>
+                <p class="text-xl text-gray-600">Los repuestos más vendidos y mejor calificados por nuestros clientes</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Product 1 -->
+                <div class="product-card bg-white rounded-xl shadow-md p-6 border border-gray-100">
+                    <div class="mb-4">
+                        <img 
+                            src="https://placehold.co/300x200" 
+                            alt="Filtro de aceite premium para motor con empaque azul y diseño de alta eficiencia"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'bg-gray-200 h-48 rounded-lg flex items-center justify-center\'><i class=\'fas fa-filter text-2xl text-gray-400\'></i></div>'"
+                        >
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Filtro de Aceite Premium</h3>
+                    <p class="text-gray-600 mb-4">Alta eficiencia en filtración para proteger tu motor</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-blue-600">$45.99</span>
+                        <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                            <i class="fas fa-cart-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card bg-white rounded-xl shadow-md p-6 border border-gray-100">
+                    <div class="mb-4">
+                        <img 
+                            src="https://placehold.co/300x200" 
+                            alt="Pastillas de freno cerámicas con superficie de fricción y sensor de desgaste incluido"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'bg-gray-200 h-48 rounded-lg flex items-center justify-center\'><i class=\'fas fa-car-crash text-2xl text-gray-400\'></i></div>'"
+                        >
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Pastillas de Freno Cerámicas</h3>
+                    <p class="text-gray-600 mb-4">Máximo rendimiento y durabilidad en frenado</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-blue-600">$89.99</span>
+                        <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                            <i class="fas fa-cart-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card bg-white rounded-xl shadow-md p-6 border border-gray-100">
+                    <div class="mb-4">
+                        <img 
+                            src="https://placehold.co/300x200" 
+                            alt="Batería automotriz de 12 voltios con terminales protectores y indicador de carga"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'bg-gray-200 h-48 rounded-lg flex items-center justify-center\'><i class=\'fas fa-battery-full text-2xl text-gray-400\'></i></div>'"
+                        >
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Batería 12V Premium</h3>
+                    <p class="text-gray-600 mb-4">Arranque confiable en todas las condiciones climáticas</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-blue-600">$129.99</span>
+                        <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                            <i class="fas fa-cart-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card bg-white rounded-xl shadow-md p-6 border border-gray-100">
+                    <div class="mb-4">
+                        <img 
+                            src="https://placehold.co/300x200" 
+                            alt="Kit de correas de distribución con tensores y rodillos de repuesto completos"
+                            class="w-full h-48 object-cover rounded-lg"
+                            onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'bg-gray-200 h-48 rounded-lg flex items-center justify-center\'><i class=\'fas fa-cog text-2xl text-gray-400\'></i></div>'"
+                        >
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Kit Correa de Distribución</h3>
+                    <p class="text-gray-600 mb-4">Completo con tensores y rodillos de alta calidad</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-blue-600">$156.99</span>
+                        <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                            <i class="fas fa-cart-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Nuestras Categorías</h2>
+                <p class="text-xl text-gray-600">Encuentra todo lo que necesitas para tu vehículo</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="category-btn bg-white rounded-xl p-6 text-center cursor-pointer shadow-md border border-gray-100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-oil-can text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="font-semibold">Motor</h3>
+                </div>
+
+                <div class="category-btn bg-white rounded-xl p-6 text-center cursor-pointer shadow-md border border-gray-100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-car-crash text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="font-semibold">Frenos</h3>
+                </div>
+
+                <div class="category-btn bg-white rounded-xl p-6 text-center cursor-pointer shadow-md border border-gray-100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-bolt text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="font-semibold">Eléctrico</h3>
+                </div>
+
+                <div class="category-btn bg-white rounded-xl p-6 text-center cursor-pointer shadow-md border border-gray-100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-cogs text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="font-semibold">Transmisión</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="nosotros" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img 
+                        src="https://placehold.co/600x400" 
+                        alt="Equipo técnico de Repuestos Lezcano trabajando en taller moderno con herramientas profesionales"
+                        class="w-full rounded-2xl shadow-xl"
+                        onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'bg-gray-200 h-80 rounded-2xl flex items-center justify-center\'><i class=\'fas fa-users text-4xl text-gray-400\'></i></div>'"
+                    >
+                </div>
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">Sobre Repuestos Lezcano</h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        Desde 2003, hemos sido la tienda de confianza para miles de conductores. Nuestra misión es proporcionar 
+                        repuestos de la más alta calidad con el mejor servicio al cliente de la industria.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="feature-icon rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-award text-white text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Calidad Garantizada</h4>
+                                <p class="text-gray-600">Todos nuestros productos tienen garantía</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="feature-icon rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-truck text-white text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Envío Rápido</h4>
+                                <p class="text-gray-600">Entrega en 24/48 horas</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="feature-icon rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-headset text-white text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Soporte Técnico</h4>
+                                <p class="text-gray-600">Asesoramiento profesional gratuito</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contacto" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Contáctanos</h2>
+                <p class="text-xl text-gray-600">Estamos aquí para ayudarte con todo lo que necesites</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-map-marker-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">Visítanos</h3>
+                    <p class="text-gray-600">Av. Principal 1234, Local 56<br>Ciudad, CP 12345</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-phone text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">Llámamos</h3>
+                    <p class="text-gray-600">+1 (555) 123-4567<br>Lun-Vie: 8:00-18:00</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-envelope text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">Escríbenos</h3>
+                    <p class="text-gray-600">info@repuestoslezcano.com<br>soporte@repuestoslezcano.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">REPUESTOS LEZCANO</h3>
+                    <p class="text-gray-400">Tu tienda de confianza para repuestos automotrices de calidad desde 2003.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Enlaces Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#inicio" class="text-gray-400 hover:text-white">Inicio</a></li>
+                        <li><a href="#productos" class="text-gray-400 hover:text-white">Productos</a></li>
+                        <li><a href="#nosotros" class="text-gray-400 hover:text-white">Nosotros</a></li>
+                        <li><a href="#contacto" class="text-gray-400 hover:text-white">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Categorías</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Motor</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Frenos</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Suspensión</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Eléctrico</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Síguenos</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-blue-400 rounded-full flex items-center justify-center hover:bg-blue-500">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-pink-600 rounded-full flex items-center justify-center hover:bg-pink-700">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400">© 2024 Repuestos Lezcano. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Simple cart functionality
+        document.querySelectorAll('button:has(.fa-cart-plus)').forEach(button => {
+            button.addEventListener('click', function() {
+                const product = this.closest('.product-card');
+                const productName = product.querySelector('h3').textContent;
+                const productPrice = product.querySelector('span').textContent;
+                
+                alert(`¡Producto agregado!\n${productName}\nPrecio: ${productPrice}`);
+            });
+        });
+
+        // Mobile menu toggle (simplified)
+        document.querySelector('.fa-bars').closest('button').addEventListener('click', function() {
+            alert('Menú móvil - En una implementación real aquí se mostraría el menú de navegación');
+        });
+    </script>
+</body>
+</html>
+
